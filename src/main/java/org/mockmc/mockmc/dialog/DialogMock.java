@@ -6,10 +6,11 @@ import io.papermc.paper.dialog.Dialog;
 import org.bukkit.NamespacedKey;
 import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NotNull;
+import org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock;
 
 import java.util.Objects;
 
-public class DialogMock implements Dialog
+public class DialogMock implements Dialog, RegistryElementBaseMock<Dialog>
 {
 
 	@NotNull

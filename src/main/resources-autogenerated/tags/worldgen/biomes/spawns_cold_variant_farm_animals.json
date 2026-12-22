@@ -2,6 +2,7 @@
 	"replace": false,
 	"values": [
 		"minecraft:cold_ocean",
+		"minecraft:dappled_forest",
 		"minecraft:deep_cold_ocean",
 		"minecraft:deep_dark",
 		"minecraft:deep_frozen_ocean",
@@ -12,6 +13,7 @@
 		"minecraft:frozen_peaks",
 		"minecraft:frozen_river",
 		"minecraft:grove",
+		"minecraft:ice_caves",
 		"minecraft:ice_spikes",
 		"minecraft:jagged_peaks",
 		"minecraft:old_growth_pine_taiga",

@@ -2,6 +2,7 @@ package org.mockmc.mockmc.command;
 
 import com.google.common.base.Preconditions;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
+import net.kyori.adventure.text.ComponentLike;
 import org.bukkit.Location;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Entity;
@@ -86,6 +87,24 @@ public class CommandSourceStackMock implements CommandSourceStack
 			return player;
 		}
 		throw new IllegalStateException("CommandSourceStack sender is not a player");
+	}
+
+	@Override
+	public void sendReply(@NotNull ComponentLike message)
+	{
+		this.sender.sendMessage(message);
+	}
+
+	@Override
+	public void sendSuccess(@NotNull ComponentLike message, boolean broadcastToOps)
+	{
+		this.sender.sendMessage(message);
+	}
+
+	@Override
+	public void sendFailure(@NotNull ComponentLike message)
+	{
+		this.sender.sendMessage(message);
 	}
 
 }

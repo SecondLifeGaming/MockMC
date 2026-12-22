@@ -33,7 +33,7 @@ class RegistryTest
 	static Stream<Tag<?>> getEmptyTags()
 	{
 		return Stream.of(Tag.INCORRECT_FOR_NETHERITE_TOOL, Tag.INCORRECT_FOR_DIAMOND_TOOL, Tag.SUPPORTS_FROGSPAWN,
-				org.bukkit.tag.DamageTypeTags.BYPASSES_COOLDOWN);
+				org.bukkit.tag.DamageTypeTags.BYPASSES_COOLDOWN, org.bukkit.tag.DamageTypeTags.NO_HURT_SOUND);
 	}
 
 }

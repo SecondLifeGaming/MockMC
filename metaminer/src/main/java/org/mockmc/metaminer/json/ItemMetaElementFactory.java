@@ -37,7 +37,7 @@ public class ItemMetaElementFactory
 		}
 		if (itemMeta.hasDamageResistant())
 		{
-			json.add("damageResistant", CollectionElementFactory.toJson(itemMeta.getDamageResistantTypes().values(), KeyedElementFactory::toJson));
+			json.add("damageResistant", CollectionElementFactory.toJson(itemMeta.getDamageResistantTypes().values(), tk -> KeyedElementFactory.toJson(tk.key())));
 		}
 		if (itemMeta.hasMaxStackSize())
 		{

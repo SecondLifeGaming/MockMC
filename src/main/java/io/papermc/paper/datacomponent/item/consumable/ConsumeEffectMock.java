@@ -1,7 +1,7 @@
 package io.papermc.paper.datacomponent.item.consumable;
 
 import io.papermc.paper.registry.set.RegistryKeySet;
-import net.kyori.adventure.key.Key;
+import org.bukkit.Sound;
 import org.bukkit.potion.PotionEffect;
 import org.bukkit.potion.PotionEffectType;
 import org.jspecify.annotations.NullMarked;
@@ -27,7 +27,7 @@ public final class ConsumeEffectMock implements ConsumeEffect
 	{
 	}
 
-	record PlaySoundMock(Key sound) implements PlaySound
+	record PlaySoundMock(Sound sound) implements PlaySound
 	{
 	}
 

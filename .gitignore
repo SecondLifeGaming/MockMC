@@ -212,6 +212,9 @@ Temporary Items
 # Ignore server folder
 /server/
 
+# Ignore runtime test logs
+/logs/
+
 # Ignore jars cache
 jars/cache/
 

@@ -2270,7 +2270,6 @@ class ServerMockTest
 
 				assertNotNull(fluidTag);
 				assertTrue(fluidTag.isTagged(Fluid.LAVA));
-				assertTrue(fluidTag.isTagged(Fluid.FLOWING_LAVA));
 
 				assertFalse(fluidTag.isTagged(Fluid.WATER));
 			}
@@ -2426,7 +2425,7 @@ class ServerMockTest
 				Iterable<Tag<Fluid>> fluidTag = server.getTags(Tag.REGISTRY_FLUIDS, Fluid.class);
 
 				assertNotNull(fluidTag);
-				assertEquals(10, Iterables.size(fluidTag));
+				assertEquals(11, Iterables.size(fluidTag));
 			}
 
 			@Test

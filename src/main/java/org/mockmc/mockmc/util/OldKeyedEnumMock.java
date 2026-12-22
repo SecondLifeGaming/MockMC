@@ -4,6 +4,7 @@ import org.bukkit.Keyed;
 import org.bukkit.NamespacedKey;
 import org.bukkit.util.OldEnum;
 import org.jetbrains.annotations.NotNull;
+import org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock;
 
 import java.io.IOException;
 import java.io.ObjectInputStream;
@@ -16,7 +17,10 @@ import java.io.ObjectOutputStream;
  */
 @SuppressWarnings(
 {"deprecation", "removal"})
-public abstract class OldKeyedEnumMock<T extends OldEnum<T>> extends OldEnumMock<T> implements Keyed
+public abstract class OldKeyedEnumMock<T extends OldEnum<T>> extends OldEnumMock<T>
+		implements
+			Keyed,
+			RegistryElementBaseMock<T>
 {
 
 	private transient NamespacedKey key;

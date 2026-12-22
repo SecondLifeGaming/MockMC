@@ -1,8 +1,9 @@
 {
-    "values": [
-        "minecraft:prismarine",
-        "minecraft:prismarine_bricks",
-        "minecraft:sea_lantern",
-        "minecraft:dark_prismarine"
-    ]
+	"replace": false,
+	"values": [
+		"minecraft:dark_prismarine",
+		"minecraft:prismarine",
+		"minecraft:prismarine_bricks",
+		"minecraft:sea_lantern"
+	]
 }

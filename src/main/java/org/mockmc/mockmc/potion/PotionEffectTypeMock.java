@@ -13,6 +13,7 @@ import org.bukkit.potion.PotionEffectType;
 import org.bukkit.potion.PotionEffectTypeCategory;
 import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NotNull;
+import org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -24,7 +25,7 @@ import java.util.Map;
  * @author TheBusyBiscuit
  */
 @SuppressWarnings("removal")
-public class PotionEffectTypeMock extends PotionEffectType
+public class PotionEffectTypeMock extends PotionEffectType implements RegistryElementBaseMock<PotionEffectType>
 {
 	@Override
 	public @NotNull Category getEffectCategory()

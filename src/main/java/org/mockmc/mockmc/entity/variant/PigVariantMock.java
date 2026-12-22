@@ -6,7 +6,10 @@ import org.bukkit.NamespacedKey;
 import org.bukkit.entity.Pig;
 import org.jetbrains.annotations.NotNull;
 
-public class PigVariantMock implements Pig.Variant
+public class PigVariantMock
+		implements
+			Pig.Variant,
+			org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock<Pig.Variant>
 {
 
 	public static PigVariantMock from(JsonObject jsonObject)

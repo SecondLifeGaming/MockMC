@@ -120,7 +120,7 @@ class TagRegistryTest
 			@NotNull
 			Map<NamespacedKey, Tag<?>> actual = TagRegistry.FLUIDS.getTags();
 			assertNotNull(actual);
-			assertEquals(10, actual.size());
+			assertEquals(11, actual.size());
 		}
 
 		@Test
@@ -174,7 +174,7 @@ class TagRegistryTest
 			@NotNull
 			Map<NamespacedKey, Tag<?>> actual = TagRegistry.DAMAGE_TYPES.getTags();
 			assertNotNull(actual);
-			assertEquals(36, actual.size());
+			assertEquals(38, actual.size());
 		}
 
 		@Test

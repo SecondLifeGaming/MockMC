@@ -9,7 +9,10 @@ import org.jspecify.annotations.NullMarked;
 import java.util.Objects;
 
 @NullMarked
-public class PigSoundVariantMock implements Pig.SoundVariant
+public class PigSoundVariantMock
+		implements
+			Pig.SoundVariant,
+			org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock<Pig.SoundVariant>
 {
 
 	public static PigSoundVariantMock from(JsonObject jsonObject)

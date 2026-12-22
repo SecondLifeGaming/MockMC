@@ -12,7 +12,7 @@
     <hr />
 </p>
 
-**MockMC** is an automated multi-platform testing framework and API compatibility engine for the modern Minecraft ecosystem. It covers the full server and proxy stack **Paper**, **Folia** (regional multithreading), **Velocity**, and **Waterfall** spanning **Minecraft 1.20.6 through 26.3**.
+**MockMC** is an automated multi-platform testing framework and API compatibility engine for the modern Minecraft ecosystem. It covers the full server and proxy stack **Paper**, **Folia** (regional multithreading), **Velocity**, and **Waterfall** spanning **Minecraft 1.20.6 through 26.4.1**.
 
 Powered by an autonomous bytecode analysis engine (`metaminer`), MockMC generates 100% compile-safe method mirrors directly from upstream server JARs, eliminating boilerplate stub maintenance so tests never crash on unmocked interface methods.
 
@@ -21,7 +21,7 @@ Powered by an autonomous bytecode analysis engine (`metaminer`), MockMC generate
 ## Key Highlights
 
 - **Full Platform Stack**: First-class support for **Paper**, **Folia** (with regional scheduler execution), **Velocity**, and **Waterfall** in a single test harness.
-- **Modern Minecraft Support (1.20.6 → 26.3)**: Built directly on the modern Data Component and Mojang-mapped architecture.
+- **Modern Minecraft Support (1.20.6 → 26.4.1)**: Built directly on the modern Data Component and Mojang-mapped architecture.
 - **Engine-First (Zero Manual Stubs)**: `metaminer` inspects upstream bytecode and generates non-crashing Smart Stubs with safe defaults (`false`, `0`, `Optional.empty()`, empty collections). Manual mocks focus purely on behavioral state progression.
 - **Descriptor-Level ABI Diff Engine**: Computes exact bytecode and source breakages across server versions, tracking binary breakages (`NoSuchMethodError`) before your plugin hits production.
 - **Interactive Version-Range Explorer**: Web-based offline search & diff explorer over 16,000+ API symbols across Paper and Folia releases.
@@ -34,12 +34,12 @@ You can add MockMC to your test suite via **Direct JAR (Zero Auth)**, **Local Cl
 
 ### Option 1: Direct Release JAR (Recommended / Zero Auth)
 
-Download the target release JAR (e.g. `mockmc-v26.3-0.1.1.jar`) directly from [GitHub Releases](https://github.com/SecondLifeGaming/MockMC/releases) and drop it into your project's `libs/` folder:
+Download the target release JAR (e.g. `mockmc-v26.4-0.1.3.jar`) directly from [GitHub Releases](https://github.com/SecondLifeGaming/MockMC/releases) and drop it into your project's `libs/` folder:
 
 ```kotlin
 // build.gradle.kts
 dependencies {
-    testImplementation(files("libs/mockmc-v26.3-0.1.1.jar"))
+    testImplementation(files("libs/mockmc-v26.4-0.1.3.jar"))
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 
@@ -70,7 +70,7 @@ repositories {
 }
 
 dependencies {
-    testImplementation("io.github.secondlifegaming:mockmc-v26.3:0.1.1")
+    testImplementation("io.github.secondlifegaming:mockmc-v26.4:0.1.3")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 ```
@@ -96,7 +96,7 @@ repositories {
 
 dependencies {
     // Replace <version> with target release tag (e.g. 0.1.1)
-    testImplementation("io.github.secondlifegaming:mockmc-v26.3:<version>")
+    testImplementation("io.github.secondlifegaming:mockmc-v26.4:<version>")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 ```
@@ -106,7 +106,7 @@ dependencies {
 ```xml
 <dependency>
     <groupId>io.github.secondlifegaming</groupId>
-    <artifactId>mockmc-v26.3</artifactId>
+    <artifactId>mockmc-v26.4</artifactId>
     <version>${mockmc.version}</version>
     <scope>test</scope>
 </dependency>
@@ -149,19 +149,19 @@ MockMC maintains an explicitly pinned multi-tier contract across upstream server
 
 | Platform      | Supported Version Span | Primary Target Build | Role & Scope                                                                        |
 | :------------ | :--------------------- | :------------------- | :---------------------------------------------------------------------------------- |
-| **Paper**     | `1.20.6` – `26.3`      | `paper-26.3-206`     | **Canonical Authority**: Bukkit & Paper APIs (`org.bukkit.*`, `io.papermc.paper.*`) |
-| **Folia**     | `1.20.6` – `26.3`      | `folia-26.3-3`       | **Platform Extension**: Regional scheduling (`io.papermc.paper.threadedregions.*`)  |
-| **Velocity**  | `4.x`                  | `velocity-4.3.0-44`  | **Proxy Extension**: Velocity proxy API (`com.velocitypowered.api.*`)               |
-| **Waterfall** | `1.21`                 | `waterfall-1.21-615` | **Proxy Extension**: BungeeCord API (`net.md_5.bungee.*`)                           |
+| **Paper**     | `1.20.6` – `26.4.1`    | `paper-26.4.1-81`              | **Canonical Authority**: Bukkit & Paper APIs (`org.bukkit.*`, `io.papermc.paper.*`) |
+| **Folia**     | `1.20.6` – `26.3`      | `folia-26.3-3`                 | **Platform Extension**: Regional scheduling (`io.papermc.paper.threadedregions.*`)  |
+| **Velocity**  | `4.x`                  | `velocity-4.4.2-SNAPSHOT-2`    | **Proxy Extension**: Velocity proxy API (`com.velocitypowered.api.*`)               |
+| **Waterfall** | `1.21`                 | `waterfall-1.21-615`           | **Proxy Extension**: BungeeCord API (`net.md_5.bungee.*`)                           |
 
 - **Zero-Downgrade Invariant**: Extension platforms (Folia, Velocity) supply platform-specific namespaces without overriding or downgrading canonical Paper classes.
-- **Historical Fallbacks**: Deprecated or removed signatures across the 1.20.6–26.3 range are maintained with `@Deprecated(forRemoval = true)` stubs.
+- **Historical Fallbacks**: Deprecated or removed signatures across the 1.20.6–26.4.1 range are maintained with `@Deprecated(forRemoval = true)` stubs.
 
 ---
 
 ## Documentation & Developer Reference
 
-- **[Interactive API Explorer & Documentation](https://secondlifegaming.github.io/MockMC/)**: Query method descriptors, view lifecycle status, and compare breaking changes across 1.20.6–26.3.
+- **[Interactive API Explorer & Documentation](https://secondlifegaming.github.io/MockMC/)**: Query method descriptors, view lifecycle status, and compare breaking changes across 1.20.6–26.4.1.
 - **[API Compatibility Report (COMPAT.md)](COMPAT.md)**: Machine-generated descriptor-level diff covering 4,000+ API changes.
 
 ---
@@ -172,7 +172,7 @@ MockMC is expanding beyond unit testing into a comprehensive API intelligence an
 
 1. **Native Language Server & IDE Plugins (IntelliJ & VS Code)**:
     - Live cross-version compatibility inspection directly in the editor.
-    - Highlights Bukkit/Paper API calls that break or do not exist on older targets within your declared version range (e.g. `1.20.6..26.3`).
+    - Highlights Bukkit/Paper API calls that break or do not exist on older targets within your declared version range (e.g. `1.20.6..26.4.1`).
     - See [RFC: Native Language Server Protocol & IDE Extensions](docs/RFC_LSP_IDE_EXTENSION.md).
 
 2. **MockMC MCP Server (Model Context Protocol)**:

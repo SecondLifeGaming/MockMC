@@ -1067,7 +1067,8 @@ public class WorldMock implements org.mockmc.mockmc.generated.server.org.bukkit.
 	@Override
 	public void setFullTime(long time)
 	{
-		TimeSkipEvent event = new TimeSkipEvent(this, ClockTimeSkipEvent.SkipReason.CUSTOM, time - this.getFullTime());
+		TimeSkipEvent event = new TimeSkipEvent(this, null, ClockTimeSkipEvent.SkipReason.CUSTOM,
+				time - this.getFullTime());
 		this.server.getPluginManager().callEvent(event);
 		if (!event.isCancelled())
 		{

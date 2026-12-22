@@ -1,5 +1,6 @@
 package org.mockmc.mockmc.registry;
 
+import io.papermc.paper.registry.RegistryAccess;
 import io.papermc.paper.registry.RegistryKey;
 import io.papermc.paper.registry.TypedKey;
 import io.papermc.paper.registry.set.RegistryKeySet;
@@ -49,6 +50,12 @@ public class RegistryKeySetMock<T extends Keyed> implements RegistryKeySet<T>
 	public @Unmodifiable Collection<T> resolve(Registry<T> registry)
 	{
 		return this.keys.stream().map(registry::get).filter(Objects::nonNull).collect(Collectors.toUnmodifiableSet());
+	}
+
+	@Override
+	public @Unmodifiable Collection<T> resolve()
+	{
+		return resolve(RegistryAccess.registryAccess().getRegistry(this.registryKey));
 	}
 
 	@Override

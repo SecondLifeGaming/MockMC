@@ -97,7 +97,25 @@ public class BaseMockGenerator implements DataGenerator {
                 return ourTypeVars[i];
             }
         }
+        // Cross-classloader / renamed type parameter fallback (isAssignableFrom is false across isolated JAR classloaders)
+        String targetClassName = clazz.getName();
+        if (tv.getGenericDeclaration() instanceof Class<?> declClass && targetClassName.equals(declClass.getName())) {
+            int idx = findTypeVariableIndex(tv, declClass);
+            if (idx >= 0 && idx < ourTypeVars.length) {
+                return ourTypeVars[idx];
+            }
+        }
         return null;
+    }
+
+    private int findTypeVariableIndex(TypeVariable<?> tv, Class<?> declClass) {
+        TypeVariable<?>[] declParams = declClass.getTypeParameters();
+        for (int i = 0; i < declParams.length; i++) {
+            if (declParams[i].equals(tv)) {
+                return i;
+            }
+        }
+        return -1;
     }
 
     private java.lang.reflect.Type lookupInTypeMap(TypeVariable<?> tv, Map<TypeVariable<?>, java.lang.reflect.Type> typeMap) {
@@ -105,13 +123,36 @@ public class BaseMockGenerator implements DataGenerator {
         if (mapped != null) {
             return mapped;
         }
-        String name = tv.getName();
-        java.lang.reflect.GenericDeclaration decl = tv.getGenericDeclaration();
-        String declName = decl instanceof Class<?> c ? c.getName() : null;
+        if (!(tv.getGenericDeclaration() instanceof Class<?> declClass)) {
+            return null;
+        }
+        String declName = declClass.getName();
+        java.lang.reflect.Type byName = lookupInTypeMapByName(tv.getName(), declName, typeMap);
+        if (byName != null) {
+            return byName;
+        }
+        int tvIndex = findTypeVariableIndex(tv, declClass);
+        return tvIndex >= 0 ? lookupInTypeMapByPosition(tvIndex, declName, typeMap) : null;
+    }
+
+    private java.lang.reflect.Type lookupInTypeMapByName(String name, String declName, Map<TypeVariable<?>, java.lang.reflect.Type> typeMap) {
         for (Map.Entry<TypeVariable<?>, java.lang.reflect.Type> entry : typeMap.entrySet()) {
             TypeVariable<?> key = entry.getKey();
-            if (key.getName().equals(name) && declName != null && key.getGenericDeclaration() instanceof Class<?> kc && kc.getName().equals(declName)) {
+            if (key.getName().equals(name) && key.getGenericDeclaration() instanceof Class<?> kc && declName.equals(kc.getName())) {
                 return entry.getValue();
+            }
+        }
+        return null;
+    }
+
+    private java.lang.reflect.Type lookupInTypeMapByPosition(int tvIndex, String declName, Map<TypeVariable<?>, java.lang.reflect.Type> typeMap) {
+        for (Map.Entry<TypeVariable<?>, java.lang.reflect.Type> entry : typeMap.entrySet()) {
+            TypeVariable<?> key = entry.getKey();
+            if (key.getGenericDeclaration() instanceof Class<?> kc && declName.equals(kc.getName())) {
+                TypeVariable<?>[] kcParams = kc.getTypeParameters();
+                if (tvIndex < kcParams.length && kcParams[tvIndex].equals(key)) {
+                    return entry.getValue();
+                }
             }
         }
         return null;
