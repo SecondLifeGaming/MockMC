@@ -61,7 +61,7 @@ Drop the release JAR into your `libs/` folder:
 ```kotlin
 // build.gradle.kts
 dependencies {
-    testImplementation(files("libs/mockmc-v26.4-0.1.3.jar"))
+    testImplementation(files("libs/mockmc-v26.4-0.1.5.jar"))
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 ```
@@ -83,7 +83,7 @@ repositories {
 }
 
 dependencies {
-    testImplementation("io.github.secondlifegaming:mockmc-v26.4:0.1.3")
+    testImplementation("io.github.secondlifegaming:mockmc-v26.4:0.1.5")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 ```
@@ -104,7 +104,7 @@ repositories {
 }
 
 dependencies {
-    // Current release line (e.g. 0.1.3)
+    // Current release line (e.g. 0.1.5)
     testImplementation("io.github.secondlifegaming:mockmc-v26.4:<version>")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }

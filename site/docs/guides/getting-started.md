@@ -13,7 +13,7 @@ Download the pre-built JAR from [GitHub Releases](https://github.com/SecondLifeG
 ```kotlin
 // build.gradle.kts
 dependencies {
-    testImplementation(files("libs/mockmc-v26.3-0.1.1.jar"))
+    testImplementation(files("libs/mockmc-v26.4-0.1.5.jar"))
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 
@@ -44,7 +44,7 @@ repositories {
 }
 
 dependencies {
-    testImplementation("io.github.secondlifegaming:mockmc-v26.3:0.1.1")
+    testImplementation("io.github.secondlifegaming:mockmc-v26.4:0.1.5")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 ```
@@ -69,8 +69,8 @@ repositories {
 }
 
 dependencies {
-    // Replace <version> with target release tag (e.g. 0.1.1)
-    testImplementation("io.github.secondlifegaming:mockmc-v26.3:<version>")
+    // Replace <version> with target release tag (e.g. 0.1.5)
+    testImplementation("io.github.secondlifegaming:mockmc-v26.4:<version>")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 ```
@@ -80,7 +80,7 @@ dependencies {
 ```xml
 <dependency>
     <groupId>io.github.secondlifegaming</groupId>
-    <artifactId>mockmc-v26.3</artifactId>
+    <artifactId>mockmc-v26.4</artifactId>
     <version>${mockmc.version}</version>
     <scope>test</scope>
 </dependency>
