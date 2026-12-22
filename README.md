@@ -95,7 +95,7 @@ repositories {
 }
 
 dependencies {
-    // Replace <version> with target release tag (e.g. 0.1.1)
+    // Replace <version> with target release tag (e.g. 0.1.3)
     testImplementation("io.github.secondlifegaming:mockmc-v26.4:<version>")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
