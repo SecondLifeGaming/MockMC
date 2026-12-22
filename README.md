@@ -34,12 +34,12 @@ You can add MockMC to your test suite via **Direct JAR (Zero Auth)**, **Local Cl
 
 ### Option 1: Direct Release JAR (Recommended / Zero Auth)
 
-Download the target release JAR (e.g. `mockmc-v26.4-0.1.3.jar`) directly from [GitHub Releases](https://github.com/SecondLifeGaming/MockMC/releases) and drop it into your project's `libs/` folder:
+Download the target release JAR (e.g. `mockmc-v26.4-0.1.5.jar`) directly from [GitHub Releases](https://github.com/SecondLifeGaming/MockMC/releases) and drop it into your project's `libs/` folder:
 
 ```kotlin
 // build.gradle.kts
 dependencies {
-    testImplementation(files("libs/mockmc-v26.4-0.1.3.jar"))
+    testImplementation(files("libs/mockmc-v26.4-0.1.5.jar"))
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 
@@ -70,7 +70,7 @@ repositories {
 }
 
 dependencies {
-    testImplementation("io.github.secondlifegaming:mockmc-v26.4:0.1.3")
+    testImplementation("io.github.secondlifegaming:mockmc-v26.4:0.1.5")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }
 ```
@@ -95,7 +95,7 @@ repositories {
 }
 
 dependencies {
-    // Replace <version> with target release tag (e.g. 0.1.3)
+    // Replace <version> with target release tag (e.g. 0.1.5)
     testImplementation("io.github.secondlifegaming:mockmc-v26.4:<version>")
     testImplementation("org.junit.jupiter:junit-jupiter:6.0.3")
 }

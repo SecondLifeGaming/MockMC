@@ -150,7 +150,7 @@
 import { ref, shallowRef, computed, onMounted } from "vue";
 
 const defaultMin = "1.20.6";
-const defaultMax = "26.3";
+const defaultMax = "26.4.1";
 
 const selectedPlatform = ref("paper");
 const minVersion = ref(defaultMin);
@@ -163,14 +163,14 @@ const loadingPage = ref(false);
 const errorMessage = ref(null);
 
 const platformVersionsMap = {
-	paper: ["26.3", "26.2", "26.1.2", "1.21.11", "1.20.6"],
+	paper: ["26.4.1", "26.3", "26.2", "26.1.2", "1.21.11", "1.20.6"],
 	folia: ["26.3", "26.2", "26.1.2", "1.21.11", "1.20.6"],
 	velocity: ["4.3.0", "4.2.1"],
 	waterfall: ["1.21"],
 };
 
 const platformVersions = computed(() => {
-	return platformVersionsMap[selectedPlatform.value] || ["26.3", "26.2"];
+	return platformVersionsMap[selectedPlatform.value] || ["26.4.1", "26.3"];
 });
 
 const activeDataPath = computed(() => {
@@ -244,16 +244,22 @@ const DIFF_METADATA_TABLE = {
 		"26.1.2-26.1.2": { totalSymbols: 14256, totalPages: 286, countAdded: 0, countRemoved: 0, countDeprecated: 0, countExtension: 0, countStable: 14256 },
 		"26.2-26.2": { totalSymbols: 14612, totalPages: 293, countAdded: 0, countRemoved: 0, countDeprecated: 0, countExtension: 0, countStable: 14612 },
 		"26.3-26.3": { totalSymbols: 14716, totalPages: 295, countAdded: 0, countRemoved: 0, countDeprecated: 0, countExtension: 0, countStable: 14716 },
+		"26.4.1-26.4.1": { totalSymbols: 15053, totalPages: 302, countAdded: 0, countRemoved: 0, countDeprecated: 0, countExtension: 0, countStable: 15053 },
 		"1.20.6-1.21.11": { totalSymbols: 15767, totalPages: 316, countAdded: 1463, countRemoved: 1569, countDeprecated: 3, countExtension: 350, countStable: 12382 },
 		"1.20.6-26.1.2": { totalSymbols: 15870, totalPages: 318, countAdded: 1519, countRemoved: 1614, countDeprecated: 3, countExtension: 350, countStable: 12384 },
 		"1.20.6-26.2": { totalSymbols: 16311, totalPages: 327, countAdded: 1657, countRemoved: 1699, countDeprecated: 2, countExtension: 350, countStable: 12603 },
 		"1.20.6-26.3": { totalSymbols: 16523, totalPages: 331, countAdded: 1774, countRemoved: 1807, countDeprecated: 2, countExtension: 350, countStable: 12590 },
+		"1.20.6-26.4.1": { totalSymbols: 17299, totalPages: 346, countAdded: 2049, countRemoved: 1896, countDeprecated: 2, countExtension: 350, countStable: 13002 },
 		"1.21.11-26.1.2": { totalSymbols: 14370, totalPages: 288, countAdded: 139, countRemoved: 114, countDeprecated: 1, countExtension: 350, countStable: 13766 },
 		"1.21.11-26.2": { totalSymbols: 14847, totalPages: 297, countAdded: 272, countRemoved: 235, countDeprecated: 1, countExtension: 350, countStable: 13989 },
 		"1.21.11-26.3": { totalSymbols: 15091, totalPages: 302, countAdded: 433, countRemoved: 375, countDeprecated: 1, countExtension: 350, countStable: 13932 },
+		"1.21.11-26.4.1": { totalSymbols: 15950, totalPages: 319, countAdded: 807, countRemoved: 547, countDeprecated: 1, countExtension: 350, countStable: 14245 },
 		"26.1.2-26.2": { totalSymbols: 14737, totalPages: 295, countAdded: 135, countRemoved: 125, countDeprecated: 0, countExtension: 350, countStable: 14127 },
 		"26.1.2-26.3": { totalSymbols: 14997, totalPages: 300, countAdded: 308, countRemoved: 281, countDeprecated: 0, countExtension: 350, countStable: 14058 },
+		"26.1.2-26.4.1": { totalSymbols: 15864, totalPages: 318, countAdded: 685, countRemoved: 461, countDeprecated: 0, countExtension: 350, countStable: 14368 },
 		"26.2-26.3": { totalSymbols: 14880, totalPages: 298, countAdded: 178, countRemoved: 164, countDeprecated: 0, countExtension: 350, countStable: 14188 },
+		"26.2-26.4.1": { totalSymbols: 15753, totalPages: 316, countAdded: 558, countRemoved: 350, countDeprecated: 0, countExtension: 350, countStable: 14495 },
+		"26.3-26.4.1": { totalSymbols: 15597, totalPages: 312, countAdded: 388, countRemoved: 194, countDeprecated: 0, countExtension: 350, countStable: 14665 },
 	},
 	folia: {
 		"1.20.6-1.20.6": { totalSymbols: 14455, totalPages: 290, countAdded: 0, countRemoved: 0, countDeprecated: 0, countExtension: 0, countStable: 14455 },
@@ -282,14 +288,14 @@ const DIFF_METADATA_TABLE = {
 	},
 };
 
-// Metadata initialized from canonical explorer-meta.json (16,523 symbols for 1.20.6 -> 26.3)
-const totalSymbolsCount = ref(16523);
-const totalPagesCount = ref(331);
-const countAdded = ref(1774);
-const countRemoved = ref(1807);
+// Metadata initialized from canonical explorer-meta.json (17,299 symbols for 1.20.6 -> 26.4.1)
+const totalSymbolsCount = ref(17299);
+const totalPagesCount = ref(346);
+const countAdded = ref(2049);
+const countRemoved = ref(1896);
 const countDeprecated = ref(2);
 const countExtension = ref(350);
-const countStable = ref(12590);
+const countStable = ref(13002);
 
 function syncRangeMetaInstant() {
 	const platform = selectedPlatform.value;
@@ -344,6 +350,10 @@ function getSingleVersionDiffConfig(v, platform) {
 		return { dir: `${base}1.21-1.21/`, filter: () => true };
 	}
 	switch (v) {
+		case "26.4.1":
+			return { dir: `${base}26.3-26.4.1/`, filter: (s) => s.status !== "REMOVED" };
+		case "26.3":
+			return { dir: `${base}26.2-26.3/`, filter: (s) => s.status !== "REMOVED" };
 		case "26.2":
 			return { dir: `${base}26.1.2-26.2/`, filter: (s) => s.status !== "REMOVED" };
 		case "26.1.2":
