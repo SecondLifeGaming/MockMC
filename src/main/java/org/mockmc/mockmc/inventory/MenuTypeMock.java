@@ -15,6 +15,7 @@ import org.bukkit.inventory.view.BrewingStandView;
 import org.bukkit.inventory.view.CrafterView;
 import org.bukkit.inventory.view.EnchantmentView;
 import org.bukkit.inventory.view.FurnaceView;
+import org.bukkit.inventory.view.JukeboxView;
 import org.bukkit.inventory.view.LecternView;
 import org.bukkit.inventory.view.LoomView;
 import org.bukkit.inventory.view.MerchantView;
@@ -91,6 +92,7 @@ public class MenuTypeMock<V extends InventoryView, B extends InventoryViewBuilde
 			Map.entry("minecraft:grindstone",
 					new MenuTypeData(InventoryView.class, "GRINDSTONE", 3, BuilderType.LOCATION)),
 			Map.entry("minecraft:hopper", new MenuTypeData(InventoryView.class, "HOPPER", 5, BuilderType.LOCATION)),
+			Map.entry("minecraft:jukebox", new MenuTypeData(JukeboxView.class, "JUKEBOX", 1, BuilderType.LOCATION)),
 			Map.entry("minecraft:lectern", new MenuTypeData(LecternView.class, "LECTERN", 1, BuilderType.LOCATION)),
 			Map.entry("minecraft:loom", new MenuTypeData(LoomView.class, "LOOM", 4, BuilderType.LOCATION)),
 			Map.entry("minecraft:merchant", new MenuTypeData(MerchantView.class, "MERCHANT", 3, BuilderType.MERCHANT)),

@@ -6,7 +6,10 @@ import org.bukkit.NamespacedKey;
 import org.bukkit.entity.Cow;
 import org.jetbrains.annotations.NotNull;
 
-public class CowVariantMock implements Cow.Variant
+public class CowVariantMock
+		implements
+			Cow.Variant,
+			org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock<Cow.Variant>
 {
 
 	public static CowVariantMock from(JsonObject jsonObject)

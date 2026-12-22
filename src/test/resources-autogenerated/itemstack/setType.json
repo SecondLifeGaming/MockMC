@@ -1,5 +1,18 @@
 [
 	{
+		"key": "minecraft:abandoned_camp_map",
+		"result": {
+			"material": "minecraft:abandoned_camp_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:acacia_boat",
 		"result": {
 			"material": "minecraft:acacia_boat",
@@ -1349,6 +1362,42 @@
 		}
 	},
 	{
+		"key": "minecraft:black_concrete_slab",
+		"result": {
+			"material": "minecraft:black_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:black_concrete_stairs",
+		"result": {
+			"material": "minecraft:black_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:black_cushion",
+		"result": {
+			"material": "minecraft:black_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:black_dye",
 		"result": {
 			"material": "minecraft:black_dye",
@@ -1444,6 +1493,30 @@
 		"key": "minecraft:black_wool",
 		"result": {
 			"material": "minecraft:black_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:black_wool_slab",
+		"result": {
+			"material": "minecraft:black_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:black_wool_stairs",
+		"result": {
+			"material": "minecraft:black_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -1656,6 +1729,42 @@
 		}
 	},
 	{
+		"key": "minecraft:blue_concrete_slab",
+		"result": {
+			"material": "minecraft:blue_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:blue_concrete_stairs",
+		"result": {
+			"material": "minecraft:blue_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:blue_cushion",
+		"result": {
+			"material": "minecraft:blue_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:blue_dye",
 		"result": {
 			"material": "minecraft:blue_dye",
@@ -1787,6 +1896,30 @@
 		"key": "minecraft:blue_wool",
 		"result": {
 			"material": "minecraft:blue_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:blue_wool_slab",
+		"result": {
+			"material": "minecraft:blue_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:blue_wool_stairs",
+		"result": {
+			"material": "minecraft:blue_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -2082,6 +2215,18 @@
 		}
 	},
 	{
+		"key": "minecraft:brittle_ice",
+		"result": {
+			"material": "minecraft:brittle_ice",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:brown_banner",
 		"result": {
 			"material": "minecraft:brown_banner",
@@ -2166,6 +2311,42 @@
 		"key": "minecraft:brown_concrete_powder",
 		"result": {
 			"material": "minecraft:brown_concrete_powder",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:brown_concrete_slab",
+		"result": {
+			"material": "minecraft:brown_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:brown_concrete_stairs",
+		"result": {
+			"material": "minecraft:brown_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:brown_cushion",
+		"result": {
+			"material": "minecraft:brown_cushion",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -2315,6 +2496,30 @@
 		}
 	},
 	{
+		"key": "minecraft:brown_wool_slab",
+		"result": {
+			"material": "minecraft:brown_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:brown_wool_stairs",
+		"result": {
+			"material": "minecraft:brown_wool_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:brush",
 		"result": {
 			"material": "minecraft:brush",
@@ -2414,6 +2619,58 @@
 		}
 	},
 	{
+		"key": "minecraft:buried_ancient_city_map",
+		"result": {
+			"material": "minecraft:buried_ancient_city_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:buried_mineshaft_map",
+		"result": {
+			"material": "minecraft:buried_mineshaft_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:buried_treasure_map",
+		"result": {
+			"material": "minecraft:buried_treasure_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:buried_trial_chambers_map",
+		"result": {
+			"material": "minecraft:buried_trial_chambers_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:burn_pottery_sherd",
 		"result": {
 			"material": "minecraft:burn_pottery_sherd",
@@ -2477,6 +2734,54 @@
 		"key": "minecraft:calcite",
 		"result": {
 			"material": "minecraft:calcite",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:calcite_pillar",
+		"result": {
+			"material": "minecraft:calcite_pillar",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:calcite_slab",
+		"result": {
+			"material": "minecraft:calcite_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:calcite_stairs",
+		"result": {
+			"material": "minecraft:calcite_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:calcite_wall",
+		"result": {
+			"material": "minecraft:calcite_wall",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -3104,6 +3409,18 @@
 		}
 	},
 	{
+		"key": "minecraft:chiseled_packed_ice",
+		"result": {
+			"material": "minecraft:chiseled_packed_ice",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:chiseled_polished_blackstone",
 		"result": {
 			"material": "minecraft:chiseled_polished_blackstone",
@@ -3155,6 +3472,18 @@
 		"key": "minecraft:chiseled_sandstone",
 		"result": {
 			"material": "minecraft:chiseled_sandstone",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:chiseled_soulshale",
+		"result": {
+			"material": "minecraft:chiseled_soulshale",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -4730,6 +5059,42 @@
 		}
 	},
 	{
+		"key": "minecraft:cyan_concrete_slab",
+		"result": {
+			"material": "minecraft:cyan_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:cyan_concrete_stairs",
+		"result": {
+			"material": "minecraft:cyan_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:cyan_cushion",
+		"result": {
+			"material": "minecraft:cyan_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:cyan_dye",
 		"result": {
 			"material": "minecraft:cyan_dye",
@@ -4825,6 +5190,30 @@
 		"key": "minecraft:cyan_wool",
 		"result": {
 			"material": "minecraft:cyan_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:cyan_wool_slab",
+		"result": {
+			"material": "minecraft:cyan_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:cyan_wool_stairs",
+		"result": {
+			"material": "minecraft:cyan_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -5603,6 +5992,32 @@
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
 				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:desert_pyramid_map",
+		"result": {
+			"material": "minecraft:desert_pyramid_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:desert_village_map",
+		"result": {
+			"material": "minecraft:desert_village_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
 				"org.bukkit.inventory.meta.Repairable"
 			]
 		}
@@ -6952,6 +7367,19 @@
 		}
 	},
 	{
+		"key": "minecraft:frostbite_spawn_egg",
+		"result": {
+			"material": "minecraft:frostbite_spawn_egg",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable",
+				"org.bukkit.inventory.meta.SpawnEggMeta"
+			]
+		}
+	},
+	{
 		"key": "minecraft:frosted_ice",
 		"result": {
 			"throws": "java.lang.NullPointerException",
@@ -7589,6 +8017,42 @@
 		}
 	},
 	{
+		"key": "minecraft:gray_concrete_slab",
+		"result": {
+			"material": "minecraft:gray_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:gray_concrete_stairs",
+		"result": {
+			"material": "minecraft:gray_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:gray_cushion",
+		"result": {
+			"material": "minecraft:gray_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:gray_dye",
 		"result": {
 			"material": "minecraft:gray_dye",
@@ -7693,6 +8157,30 @@
 		}
 	},
 	{
+		"key": "minecraft:gray_wool_slab",
+		"result": {
+			"material": "minecraft:gray_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:gray_wool_stairs",
+		"result": {
+			"material": "minecraft:gray_wool_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:green_banner",
 		"result": {
 			"material": "minecraft:green_banner",
@@ -7777,6 +8265,42 @@
 		"key": "minecraft:green_concrete_powder",
 		"result": {
 			"material": "minecraft:green_concrete_powder",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:green_concrete_slab",
+		"result": {
+			"material": "minecraft:green_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:green_concrete_stairs",
+		"result": {
+			"material": "minecraft:green_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:green_cushion",
+		"result": {
+			"material": "minecraft:green_cushion",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -7881,6 +8405,30 @@
 		"key": "minecraft:green_wool",
 		"result": {
 			"material": "minecraft:green_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:green_wool_slab",
+		"result": {
+			"material": "minecraft:green_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:green_wool_stairs",
+		"result": {
+			"material": "minecraft:green_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -8230,6 +8778,42 @@
 		"key": "minecraft:ice",
 		"result": {
 			"material": "minecraft:ice",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:ice_ball",
+		"result": {
+			"material": "minecraft:ice_ball",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:ice_crystal",
+		"result": {
+			"material": "minecraft:ice_crystal",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:icicle",
+		"result": {
+			"material": "minecraft:icicle",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -8775,6 +9359,19 @@
 		}
 	},
 	{
+		"key": "minecraft:jungle_pyramid_map",
+		"result": {
+			"material": "minecraft:jungle_pyramid_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:jungle_sapling",
 		"result": {
 			"material": "minecraft:jungle_sapling",
@@ -9252,6 +9849,42 @@
 		}
 	},
 	{
+		"key": "minecraft:light_blue_concrete_slab",
+		"result": {
+			"material": "minecraft:light_blue_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_blue_concrete_stairs",
+		"result": {
+			"material": "minecraft:light_blue_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_blue_cushion",
+		"result": {
+			"material": "minecraft:light_blue_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:light_blue_dye",
 		"result": {
 			"material": "minecraft:light_blue_dye",
@@ -9356,6 +9989,30 @@
 		}
 	},
 	{
+		"key": "minecraft:light_blue_wool_slab",
+		"result": {
+			"material": "minecraft:light_blue_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_blue_wool_stairs",
+		"result": {
+			"material": "minecraft:light_blue_wool_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:light_gray_banner",
 		"result": {
 			"material": "minecraft:light_gray_banner",
@@ -9440,6 +10097,42 @@
 		"key": "minecraft:light_gray_concrete_powder",
 		"result": {
 			"material": "minecraft:light_gray_concrete_powder",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_gray_concrete_slab",
+		"result": {
+			"material": "minecraft:light_gray_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_gray_concrete_stairs",
+		"result": {
+			"material": "minecraft:light_gray_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_gray_cushion",
+		"result": {
+			"material": "minecraft:light_gray_cushion",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -9544,6 +10237,30 @@
 		"key": "minecraft:light_gray_wool",
 		"result": {
 			"material": "minecraft:light_gray_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_gray_wool_slab",
+		"result": {
+			"material": "minecraft:light_gray_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:light_gray_wool_stairs",
+		"result": {
+			"material": "minecraft:light_gray_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -9706,6 +10423,42 @@
 		}
 	},
 	{
+		"key": "minecraft:lime_concrete_slab",
+		"result": {
+			"material": "minecraft:lime_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:lime_concrete_stairs",
+		"result": {
+			"material": "minecraft:lime_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:lime_cushion",
+		"result": {
+			"material": "minecraft:lime_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:lime_dye",
 		"result": {
 			"material": "minecraft:lime_dye",
@@ -9801,6 +10554,30 @@
 		"key": "minecraft:lime_wool",
 		"result": {
 			"material": "minecraft:lime_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:lime_wool_slab",
+		"result": {
+			"material": "minecraft:lime_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:lime_wool_stairs",
+		"result": {
+			"material": "minecraft:lime_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -9965,6 +10742,42 @@
 		}
 	},
 	{
+		"key": "minecraft:magenta_concrete_slab",
+		"result": {
+			"material": "minecraft:magenta_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:magenta_concrete_stairs",
+		"result": {
+			"material": "minecraft:magenta_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:magenta_cushion",
+		"result": {
+			"material": "minecraft:magenta_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:magenta_dye",
 		"result": {
 			"material": "minecraft:magenta_dye",
@@ -10060,6 +10873,30 @@
 		"key": "minecraft:magenta_wool",
 		"result": {
 			"material": "minecraft:magenta_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:magenta_wool_slab",
+		"result": {
+			"material": "minecraft:magenta_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:magenta_wool_stairs",
+		"result": {
+			"material": "minecraft:magenta_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -10838,6 +11675,18 @@
 		"key": "minecraft:music_disc_far",
 		"result": {
 			"material": "minecraft:music_disc_far",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:music_disc_flurry",
+		"result": {
+			"material": "minecraft:music_disc_flurry",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -11680,6 +12529,19 @@
 		}
 	},
 	{
+		"key": "minecraft:ocean_monument_map",
+		"result": {
+			"material": "minecraft:ocean_monument_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:ocelot_spawn_egg",
 		"result": {
 			"material": "minecraft:ocelot_spawn_egg",
@@ -11835,6 +12697,42 @@
 		}
 	},
 	{
+		"key": "minecraft:orange_concrete_slab",
+		"result": {
+			"material": "minecraft:orange_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:orange_concrete_stairs",
+		"result": {
+			"material": "minecraft:orange_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:orange_cushion",
+		"result": {
+			"material": "minecraft:orange_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:orange_dye",
 		"result": {
 			"material": "minecraft:orange_dye",
@@ -11862,6 +12760,18 @@
 		"key": "minecraft:orange_harness",
 		"result": {
 			"material": "minecraft:orange_harness",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:orange_poplar_leaves",
+		"result": {
+			"material": "minecraft:orange_poplar_leaves",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -11942,6 +12852,30 @@
 		"key": "minecraft:orange_wool",
 		"result": {
 			"material": "minecraft:orange_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:orange_wool_slab",
+		"result": {
+			"material": "minecraft:orange_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:orange_wool_stairs",
+		"result": {
+			"material": "minecraft:orange_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -12148,6 +13082,54 @@
 		"key": "minecraft:packed_ice",
 		"result": {
 			"material": "minecraft:packed_ice",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:packed_ice_brick_slab",
+		"result": {
+			"material": "minecraft:packed_ice_brick_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:packed_ice_brick_stairs",
+		"result": {
+			"material": "minecraft:packed_ice_brick_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:packed_ice_brick_wall",
+		"result": {
+			"material": "minecraft:packed_ice_brick_wall",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:packed_ice_bricks",
+		"result": {
+			"material": "minecraft:packed_ice_bricks",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -12739,6 +13721,42 @@
 		}
 	},
 	{
+		"key": "minecraft:pink_concrete_slab",
+		"result": {
+			"material": "minecraft:pink_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:pink_concrete_stairs",
+		"result": {
+			"material": "minecraft:pink_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:pink_cushion",
+		"result": {
+			"material": "minecraft:pink_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:pink_dye",
 		"result": {
 			"material": "minecraft:pink_dye",
@@ -12867,6 +13885,30 @@
 		}
 	},
 	{
+		"key": "minecraft:pink_wool_slab",
+		"result": {
+			"material": "minecraft:pink_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:pink_wool_stairs",
+		"result": {
+			"material": "minecraft:pink_wool_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:piston",
 		"result": {
 			"material": "minecraft:piston",
@@ -12912,6 +13954,19 @@
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
 				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:plains_village_map",
+		"result": {
+			"material": "minecraft:plains_village_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
 				"org.bukkit.inventory.meta.Repairable"
 			]
 		}
@@ -13157,6 +14212,102 @@
 		"key": "minecraft:polished_blackstone_wall",
 		"result": {
 			"material": "minecraft:polished_blackstone_wall",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite",
+		"result": {
+			"material": "minecraft:polished_calcite",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite_brick_slab",
+		"result": {
+			"material": "minecraft:polished_calcite_brick_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite_brick_stairs",
+		"result": {
+			"material": "minecraft:polished_calcite_brick_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite_brick_wall",
+		"result": {
+			"material": "minecraft:polished_calcite_brick_wall",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite_bricks",
+		"result": {
+			"material": "minecraft:polished_calcite_bricks",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite_slab",
+		"result": {
+			"material": "minecraft:polished_calcite_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite_stairs",
+		"result": {
+			"material": "minecraft:polished_calcite_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:polished_calcite_wall",
+		"result": {
+			"material": "minecraft:polished_calcite_wall",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -13421,6 +14572,227 @@
 		"key": "minecraft:polished_tuff_wall",
 		"result": {
 			"material": "minecraft:polished_tuff_wall",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_boat",
+		"result": {
+			"material": "minecraft:poplar_boat",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_button",
+		"result": {
+			"material": "minecraft:poplar_button",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_chest_boat",
+		"result": {
+			"material": "minecraft:poplar_chest_boat",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_door",
+		"result": {
+			"material": "minecraft:poplar_door",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_fence",
+		"result": {
+			"material": "minecraft:poplar_fence",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_fence_gate",
+		"result": {
+			"material": "minecraft:poplar_fence_gate",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_hanging_sign",
+		"result": {
+			"material": "minecraft:poplar_hanging_sign",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.BlockStateMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_log",
+		"result": {
+			"material": "minecraft:poplar_log",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_planks",
+		"result": {
+			"material": "minecraft:poplar_planks",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_pressure_plate",
+		"result": {
+			"material": "minecraft:poplar_pressure_plate",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_sapling",
+		"result": {
+			"material": "minecraft:poplar_sapling",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_shelf",
+		"result": {
+			"material": "minecraft:poplar_shelf",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.BlockStateMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_sign",
+		"result": {
+			"material": "minecraft:poplar_sign",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.BlockStateMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_slab",
+		"result": {
+			"material": "minecraft:poplar_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_stairs",
+		"result": {
+			"material": "minecraft:poplar_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_trapdoor",
+		"result": {
+			"material": "minecraft:poplar_trapdoor",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:poplar_wall_hanging_sign",
+		"result": {
+			"throws": "java.lang.NullPointerException",
+			"throwsMsg": "Cannot invoke \"net.minecraft.world.level.ItemLike.asItem()\" because \"item\" is null"
+		}
+	},
+	{
+		"key": "minecraft:poplar_wall_sign",
+		"result": {
+			"throws": "java.lang.NullPointerException",
+			"throwsMsg": "Cannot invoke \"net.minecraft.world.level.ItemLike.asItem()\" because \"item\" is null"
+		}
+	},
+	{
+		"key": "minecraft:poplar_wood",
+		"result": {
+			"material": "minecraft:poplar_wood",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -13708,6 +15080,13 @@
 	},
 	{
 		"key": "minecraft:potted_pink_tulip",
+		"result": {
+			"throws": "java.lang.NullPointerException",
+			"throwsMsg": "Cannot invoke \"net.minecraft.world.level.ItemLike.asItem()\" because \"item\" is null"
+		}
+	},
+	{
+		"key": "minecraft:potted_poplar_sapling",
 		"result": {
 			"throws": "java.lang.NullPointerException",
 			"throwsMsg": "Cannot invoke \"net.minecraft.world.level.ItemLike.asItem()\" because \"item\" is null"
@@ -14108,6 +15487,42 @@
 		}
 	},
 	{
+		"key": "minecraft:purple_concrete_slab",
+		"result": {
+			"material": "minecraft:purple_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:purple_concrete_stairs",
+		"result": {
+			"material": "minecraft:purple_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:purple_cushion",
+		"result": {
+			"material": "minecraft:purple_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:purple_dye",
 		"result": {
 			"material": "minecraft:purple_dye",
@@ -14203,6 +15618,30 @@
 		"key": "minecraft:purple_wool",
 		"result": {
 			"material": "minecraft:purple_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:purple_wool_slab",
+		"result": {
+			"material": "minecraft:purple_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:purple_wool_stairs",
+		"result": {
+			"material": "minecraft:purple_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -14607,6 +16046,42 @@
 		}
 	},
 	{
+		"key": "minecraft:red_concrete_slab",
+		"result": {
+			"material": "minecraft:red_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:red_concrete_stairs",
+		"result": {
+			"material": "minecraft:red_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:red_cushion",
+		"result": {
+			"material": "minecraft:red_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:red_dye",
 		"result": {
 			"material": "minecraft:red_dye",
@@ -14715,6 +16190,18 @@
 		}
 	},
 	{
+		"key": "minecraft:red_poplar_leaves",
+		"result": {
+			"material": "minecraft:red_poplar_leaves",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:red_sand",
 		"result": {
 			"material": "minecraft:red_sand",
@@ -14766,6 +16253,18 @@
 		"key": "minecraft:red_sandstone_wall",
 		"result": {
 			"material": "minecraft:red_sandstone_wall",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:red_shrub",
+		"result": {
+			"material": "minecraft:red_shrub",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -14846,6 +16345,30 @@
 		"key": "minecraft:red_wool",
 		"result": {
 			"material": "minecraft:red_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:red_wool_slab",
+		"result": {
+			"material": "minecraft:red_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:red_wool_stairs",
+		"result": {
+			"material": "minecraft:red_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -15219,6 +16742,19 @@
 		}
 	},
 	{
+		"key": "minecraft:savanna_village_map",
+		"result": {
+			"material": "minecraft:savanna_village_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:scaffolding",
 		"result": {
 			"material": "minecraft:scaffolding",
@@ -15399,6 +16935,18 @@
 				"org.bukkit.inventory.meta.ItemMeta",
 				"org.bukkit.inventory.meta.Repairable",
 				"org.bukkit.inventory.meta.SpawnEggMeta"
+			]
+		}
+	},
+	{
+		"key": "minecraft:shelf_mushroom",
+		"result": {
+			"material": "minecraft:shelf_mushroom",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
 			]
 		}
 	},
@@ -15901,6 +17449,54 @@
 		}
 	},
 	{
+		"key": "minecraft:snow_brick_slab",
+		"result": {
+			"material": "minecraft:snow_brick_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:snow_brick_stairs",
+		"result": {
+			"material": "minecraft:snow_brick_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:snow_brick_wall",
+		"result": {
+			"material": "minecraft:snow_brick_wall",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:snow_bricks",
+		"result": {
+			"material": "minecraft:snow_bricks",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:snow_golem_spawn_egg",
 		"result": {
 			"material": "minecraft:snow_golem_spawn_egg",
@@ -15921,6 +17517,19 @@
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
 				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:snowy_village_map",
+		"result": {
+			"material": "minecraft:snowy_village_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
 				"org.bukkit.inventory.meta.Repairable"
 			]
 		}
@@ -16574,6 +18183,18 @@
 		}
 	},
 	{
+		"key": "minecraft:straw_bed",
+		"result": {
+			"material": "minecraft:straw_bed",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:stray_spawn_egg",
 		"result": {
 			"material": "minecraft:stray_spawn_egg",
@@ -16831,6 +18452,30 @@
 		"key": "minecraft:stripped_pale_oak_wood",
 		"result": {
 			"material": "minecraft:stripped_pale_oak_wood",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:stripped_poplar_log",
+		"result": {
+			"material": "minecraft:stripped_poplar_log",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:stripped_poplar_wood",
+		"result": {
+			"material": "minecraft:stripped_poplar_wood",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -17121,6 +18766,19 @@
 		}
 	},
 	{
+		"key": "minecraft:swamp_hut_map",
+		"result": {
+			"material": "minecraft:swamp_hut_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:sweet_berries",
 		"result": {
 			"material": "minecraft:sweet_berries",
@@ -17161,6 +18819,19 @@
 				"org.bukkit.inventory.meta.ItemMeta",
 				"org.bukkit.inventory.meta.Repairable",
 				"org.bukkit.inventory.meta.SpawnEggMeta"
+			]
+		}
+	},
+	{
+		"key": "minecraft:taiga_village_map",
+		"result": {
+			"material": "minecraft:taiga_village_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
 			]
 		}
 	},
@@ -17826,6 +19497,19 @@
 				"org.bukkit.inventory.meta.ItemMeta",
 				"org.bukkit.inventory.meta.Repairable",
 				"org.bukkit.inventory.meta.SpawnEggMeta"
+			]
+		}
+	},
+	{
+		"key": "minecraft:warm_ocean_ruins_map",
+		"result": {
+			"material": "minecraft:warm_ocean_ruins_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
 			]
 		}
 	},
@@ -19171,6 +20855,42 @@
 		}
 	},
 	{
+		"key": "minecraft:white_concrete_slab",
+		"result": {
+			"material": "minecraft:white_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:white_concrete_stairs",
+		"result": {
+			"material": "minecraft:white_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:white_cushion",
+		"result": {
+			"material": "minecraft:white_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:white_dye",
 		"result": {
 			"material": "minecraft:white_dye",
@@ -19278,6 +20998,30 @@
 		"key": "minecraft:white_wool",
 		"result": {
 			"material": "minecraft:white_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:white_wool_slab",
+		"result": {
+			"material": "minecraft:white_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:white_wool_stairs",
+		"result": {
+			"material": "minecraft:white_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -19493,6 +21237,19 @@
 		}
 	},
 	{
+		"key": "minecraft:woodland_mansion_map",
+		"result": {
+			"material": "minecraft:woodland_mansion_map",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.MapMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:writable_book",
 		"result": {
 			"material": "minecraft:writable_book",
@@ -19613,6 +21370,42 @@
 		}
 	},
 	{
+		"key": "minecraft:yellow_concrete_slab",
+		"result": {
+			"material": "minecraft:yellow_concrete_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:yellow_concrete_stairs",
+		"result": {
+			"material": "minecraft:yellow_concrete_stairs",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:yellow_cushion",
+		"result": {
+			"material": "minecraft:yellow_cushion",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
 		"key": "minecraft:yellow_dye",
 		"result": {
 			"material": "minecraft:yellow_dye",
@@ -19640,6 +21433,18 @@
 		"key": "minecraft:yellow_harness",
 		"result": {
 			"material": "minecraft:yellow_harness",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:yellow_poplar_leaves",
+		"result": {
+			"material": "minecraft:yellow_poplar_leaves",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",
@@ -19708,6 +21513,30 @@
 		"key": "minecraft:yellow_wool",
 		"result": {
 			"material": "minecraft:yellow_wool",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:yellow_wool_slab",
+		"result": {
+			"material": "minecraft:yellow_wool_slab",
+			"meta": [
+				"org.bukkit.inventory.meta.BlockDataMeta",
+				"org.bukkit.inventory.meta.Damageable",
+				"org.bukkit.inventory.meta.ItemMeta",
+				"org.bukkit.inventory.meta.Repairable"
+			]
+		}
+	},
+	{
+		"key": "minecraft:yellow_wool_stairs",
+		"result": {
+			"material": "minecraft:yellow_wool_stairs",
 			"meta": [
 				"org.bukkit.inventory.meta.BlockDataMeta",
 				"org.bukkit.inventory.meta.Damageable",

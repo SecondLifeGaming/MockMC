@@ -64,7 +64,7 @@ public final class VersionDiffEngine {
 						PairwiseDiff.SymbolType.CLASS,
 						PairwiseDiff.ChangeCategory.REMOVED,
 						PairwiseDiff.CompatibilityImpact.BINARY_INCOMPATIBLE,
-						new PairwiseDiff.Details(null, fromClass.accessFlags(), "Class removed upstream in " + toVer, null),
+						new PairwiseDiff.Details(null, fromClass.accessFlags(), "Class removed upstream by " + toVer, null),
 						null
 				));
 			} else if (fromClass == null && toClass != null) {
@@ -351,7 +351,7 @@ public final class VersionDiffEngine {
 					PairwiseDiff.SymbolType.METHOD,
 					PairwiseDiff.ChangeCategory.REMOVED,
 					PairwiseDiff.CompatibilityImpact.BINARY_INCOMPATIBLE,
-					new PairwiseDiff.Details(fromMethod.descriptor(), fromMethod.accessFlags(), "Method removed upstream in " + ctx.toVer(), null),
+					new PairwiseDiff.Details(fromMethod.descriptor(), fromMethod.accessFlags(), "Method removed upstream by " + ctx.toVer(), null),
 					null
 			);
 			ctx.changes().add(entry);
@@ -483,7 +483,7 @@ public final class VersionDiffEngine {
 						PairwiseDiff.SymbolType.FIELD,
 						PairwiseDiff.ChangeCategory.REMOVED,
 						PairwiseDiff.CompatibilityImpact.BINARY_INCOMPATIBLE,
-						new PairwiseDiff.Details(f.descriptor(), f.accessFlags(), "Field removed upstream in " + toVer, null),
+						new PairwiseDiff.Details(f.descriptor(), f.accessFlags(), "Field removed upstream by " + toVer, null),
 						null
 				));
 			}

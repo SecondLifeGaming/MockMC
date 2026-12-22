@@ -1,5 +1,6 @@
 {
-    "values": [
-        "minecraft:interaction"
-    ]
+	"replace": false,
+	"values": [
+		"minecraft:interaction"
+	]
 }

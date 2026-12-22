@@ -8,10 +8,12 @@ import org.bukkit.generator.structure.Structure;
 import org.bukkit.generator.structure.StructureType;
 import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NotNull;
+import org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock;
 
 public class StructureMock extends Structure
 		implements
-			org.mockmc.mockmc.generated.server.org.bukkit.generator.structure.GeneratedStructureBaseMock
+			org.mockmc.mockmc.generated.server.org.bukkit.generator.structure.GeneratedStructureBaseMock,
+			RegistryElementBaseMock<Structure>
 {
 
 	private final NamespacedKey key;

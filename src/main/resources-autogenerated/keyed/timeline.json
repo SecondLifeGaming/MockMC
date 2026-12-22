@@ -1,0 +1,20 @@
+{
+	"values": [
+		{
+			"clock": "minecraft:overworld",
+			"key": "minecraft:day"
+		},
+		{
+			"clock": "minecraft:overworld",
+			"key": "minecraft:early_game"
+		},
+		{
+			"clock": "minecraft:overworld",
+			"key": "minecraft:moon"
+		},
+		{
+			"clock": "minecraft:overworld",
+			"key": "minecraft:villager_schedule"
+		}
+	]
+}

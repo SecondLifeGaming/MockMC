@@ -27,7 +27,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class TrialSpawnerStateMockTest
 {
 
-	private static class LootTableMock implements LootTable
+	private static class LootTableMock implements org.mockmc.mockmc.generated.server.org.bukkit.loot.LootTableBaseMock
 	{
 
 		@Override

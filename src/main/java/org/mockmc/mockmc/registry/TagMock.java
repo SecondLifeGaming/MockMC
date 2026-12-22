@@ -81,6 +81,13 @@ public class TagMock<T extends Keyed> implements Tag<T>, org.mockmc.mockmc.gener
 	}
 
 	@Override
+	@Unmodifiable
+	public Collection<T> resolve()
+	{
+		return this.values;
+	}
+
+	@Override
 	public boolean contains(TypedKey<T> valueKey)
 	{
 		return this.values.stream().anyMatch(v -> v.getKey().equals(valueKey.key()));

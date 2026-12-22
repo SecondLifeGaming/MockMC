@@ -1,5 +1,6 @@
 {
-    "values": [
-        "minecraft:obsidian"
-    ]
+	"replace": false,
+	"values": [
+		"minecraft:obsidian"
+	]
 }

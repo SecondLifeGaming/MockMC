@@ -5,7 +5,10 @@ import org.bukkit.NamespacedKey;
 import org.bukkit.entity.Wolf;
 import org.jetbrains.annotations.NotNull;
 
-public class WolfVariantMock implements Wolf.Variant
+public class WolfVariantMock
+		implements
+			Wolf.Variant,
+			org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock<Wolf.Variant>
 {
 
 	private final NamespacedKey namespacedKey;

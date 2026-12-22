@@ -1,5 +1,6 @@
 {
-    "values": [
-        "minecraft:bedrock"
-    ]
+	"replace": false,
+	"values": [
+		"minecraft:bedrock"
+	]
 }

@@ -68,7 +68,9 @@ jobs:
 
       - name: Update README version
         run: |
-          sed -i "s/mockmc-v26\.2:[0-9]\+\.[0-9]\+\.[0-9]\+/mockmc-v26.2:${{ inputs.version }}/g" README.md
+          PAPER_VERSION=$(grep '^paper.api.version=' gradle.properties | cut -d'=' -f2 | tr -d '[:space:]')
+          sed -i "s/mockmc-v[0-9]\+\.[0-9]\+:[0-9]\+\.[0-9]\+\.[0-9]\+/mockmc-v${PAPER_VERSION}:${{ inputs.version }}/g" README.md
+          sed -i "s/mockmc-v[0-9]\+\.[0-9]\+-[0-9]\+\.[0-9]\+\.[0-9]\+\.jar/mockmc-v${PAPER_VERSION}-${{ inputs.version }}.jar/g" README.md
           sed -i "s|<version>[0-9]\+\.[0-9]\+\.[0-9]\+</version><!-- mockmc-version -->|<version>${{ inputs.version }}</version><!-- mockmc-version -->|g" README.md
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

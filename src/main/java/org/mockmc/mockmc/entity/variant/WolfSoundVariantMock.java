@@ -6,7 +6,10 @@ import org.bukkit.NamespacedKey;
 import org.bukkit.entity.Wolf;
 import org.jetbrains.annotations.NotNull;
 
-public class WolfSoundVariantMock implements Wolf.SoundVariant
+public class WolfSoundVariantMock
+		implements
+			Wolf.SoundVariant,
+			org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock<Wolf.SoundVariant>
 {
 
 	public static WolfSoundVariantMock from(JsonObject jsonObject)

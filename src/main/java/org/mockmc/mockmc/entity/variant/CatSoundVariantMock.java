@@ -9,7 +9,10 @@ import org.jspecify.annotations.NullMarked;
 import java.util.Objects;
 
 @NullMarked
-public class CatSoundVariantMock implements Cat.SoundVariant
+public class CatSoundVariantMock
+		implements
+			Cat.SoundVariant,
+			org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock<Cat.SoundVariant>
 {
 
 	public static CatSoundVariantMock from(JsonObject jsonObject)

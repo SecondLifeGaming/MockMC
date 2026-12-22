@@ -1,7 +1,6 @@
 package io.papermc.paper.datacomponent.item;
 
-import net.kyori.adventure.key.Key;
-import org.bukkit.NamespacedKey;
+import org.bukkit.Sound;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockmc.mockmc.MockMCExtension;
@@ -18,8 +17,8 @@ class PiercingWeaponMockTest
 	@Test
 	void givenSimpleCreation()
 	{
-		Key hitSound = NamespacedKey.fromString("test:hitSound");
-		Key sound = NamespacedKey.fromString("test:sound");
+		Sound hitSound = Sound.ENTITY_PLAYER_ATTACK_STRONG;
+		Sound sound = Sound.ENTITY_PLAYER_ATTACK_SWEEP;
 
 		PiercingWeapon piercing = PiercingWeapon.piercingWeapon().dealsKnockback(true).dismounts(false)
 				.hitSound(hitSound).sound(sound).build();

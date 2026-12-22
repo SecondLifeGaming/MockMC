@@ -5,11 +5,12 @@ import com.google.gson.JsonObject;
 import org.bukkit.GameRule;
 import org.bukkit.NamespacedKey;
 import org.jspecify.annotations.NullMarked;
+import org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock;
 
 import java.util.function.Function;
 
 @NullMarked
-public class GameRuleMock<T> extends GameRule<T>
+public class GameRuleMock<T> extends GameRule<T> implements RegistryElementBaseMock<GameRule<T>>
 {
 
 	private final Class<T> type;

@@ -1,6 +1,6 @@
 package io.papermc.paper.datacomponent.item;
 
-import net.kyori.adventure.key.Key;
+import org.bukkit.Sound;
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
 
@@ -12,8 +12,8 @@ public class PiercingWeaponMock implements PiercingWeapon
 
 	private final boolean dealsKnockback;
 	private final boolean dismounts;
-	private final @Nullable Key sound;
-	private final @Nullable Key hitSound;
+	private final @Nullable Sound sound;
+	private final @Nullable Sound hitSound;
 
 	private PiercingWeaponMock(BuilderMock builder)
 	{
@@ -36,13 +36,13 @@ public class PiercingWeaponMock implements PiercingWeapon
 	}
 
 	@Override
-	public @Nullable Key sound()
+	public @Nullable Sound sound()
 	{
 		return this.sound;
 	}
 
 	@Override
-	public @Nullable Key hitSound()
+	public @Nullable Sound hitSound()
 	{
 		return this.hitSound;
 	}
@@ -52,8 +52,8 @@ public class PiercingWeaponMock implements PiercingWeapon
 
 		private boolean dealsKnockback;
 		private boolean dismounts;
-		private @Nullable Key sound;
-		private @Nullable Key hitSound;
+		private @Nullable Sound sound;
+		private @Nullable Sound hitSound;
 
 		@Override
 		public Builder dealsKnockback(boolean dealsKnockback)
@@ -70,14 +70,14 @@ public class PiercingWeaponMock implements PiercingWeapon
 		}
 
 		@Override
-		public Builder sound(@Nullable Key sound)
+		public Builder sound(@Nullable Sound sound)
 		{
 			this.sound = sound;
 			return this;
 		}
 
 		@Override
-		public Builder hitSound(@Nullable Key sound)
+		public Builder hitSound(@Nullable Sound sound)
 		{
 			this.hitSound = sound;
 			return this;

@@ -1,7 +1,8 @@
 {
-    "values": [
-        "minecraft:grass_block",
-        "minecraft:dirt_path",
-        "minecraft:dirt"
-    ]
+	"replace": false,
+	"values": [
+		"minecraft:dirt",
+		"minecraft:dirt_path",
+		"minecraft:grass_block"
+	]
 }

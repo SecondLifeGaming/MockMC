@@ -4,8 +4,9 @@ import com.google.gson.JsonObject;
 import io.papermc.paper.datacomponent.DataComponentType;
 import org.bukkit.NamespacedKey;
 import org.jetbrains.annotations.NotNull;
+import org.mockmc.mockmc.generated.server.io.papermc.paper.registry.RegistryElementBaseMock;
 
-public class DataComponentTypeMock implements DataComponentType
+public class DataComponentTypeMock implements DataComponentType, RegistryElementBaseMock<DataComponentType>
 {
 
 	private final NamespacedKey key;

@@ -1,13 +1,13 @@
 # MockMC API Coverage Report
 
-Generated on: 2026-10-20T18:59:49.169890365Z
+Generated on: 2026-12-22T06:35:27.467691430Z
 
 ## Accounted-For API Surface: 100.00%
 
-- **Total Discovered API Methods**: 12964
-- **Category A: Automated BaseMocks**: 12484
+- **Total Discovered API Methods**: 13141
+- **Category A: Automated BaseMocks**: 12605
 - **Category B: Manual Implementations**: 0
-- **Category C: Justified Exclusions**: 480
+- **Category C: Justified Exclusions**: 536
 - **Unaccounted Methods**: 0
 
 ## Coverage by Package
@@ -16,7 +16,7 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | --- | --- | --- |
 | co.aikar.timings | 14 | 100% Accounted |
 | com.destroystokyo.paper | 22 | 100% Accounted |
-| com.destroystokyo.paper.block | 10 | 100% Accounted |
+| com.destroystokyo.paper.block | 5 | 100% Accounted |
 | com.destroystokyo.paper.brigadier | 8 | 100% Accounted |
 | com.destroystokyo.paper.entity | 52 | 100% Accounted |
 | com.destroystokyo.paper.entity.ai | 42 | 100% Accounted |
@@ -40,7 +40,7 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | com.velocitypowered.api.proxy.server | 4 | 100% Accounted |
 | com.velocitypowered.api.scheduler | 6 | 100% Accounted |
 | com.velocitypowered.api.util | 5 | 100% Accounted |
-| io.papermc.paper | 70 | 100% Accounted |
+| io.papermc.paper | 72 | 100% Accounted |
 | io.papermc.paper.advancement | 18 | 100% Accounted |
 | io.papermc.paper.annotation | 0 | 100% Accounted |
 | io.papermc.paper.ban | 2 | 100% Accounted |
@@ -51,7 +51,7 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | io.papermc.paper.block.pot | 0 | 100% Accounted |
 | io.papermc.paper.chat | 2 | 100% Accounted |
 | io.papermc.paper.command | 12 | 100% Accounted |
-| io.papermc.paper.command.brigadier | 46 | 100% Accounted |
+| io.papermc.paper.command.brigadier | 60 | 100% Accounted |
 | io.papermc.paper.command.brigadier.argument | 14 | 100% Accounted |
 | io.papermc.paper.command.brigadier.argument.position | 12 | 100% Accounted |
 | io.papermc.paper.command.brigadier.argument.predicate | 4 | 100% Accounted |
@@ -59,9 +59,9 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | io.papermc.paper.command.brigadier.argument.resolvers | 4 | 100% Accounted |
 | io.papermc.paper.command.brigadier.argument.resolvers.selector | 0 | 100% Accounted |
 | io.papermc.paper.configuration | 4 | 100% Accounted |
-| io.papermc.paper.connection | 44 | 100% Accounted |
+| io.papermc.paper.connection | 46 | 100% Accounted |
 | io.papermc.paper.datacomponent | 18 | 100% Accounted |
-| io.papermc.paper.datacomponent.item | 247 | 100% Accounted |
+| io.papermc.paper.datacomponent.item | 249 | 100% Accounted |
 | io.papermc.paper.datacomponent.item.attribute | 0 | 100% Accounted |
 | io.papermc.paper.datacomponent.item.blocksattacks | 16 | 100% Accounted |
 | io.papermc.paper.datacomponent.item.consumable | 0 | 100% Accounted |
@@ -74,7 +74,8 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | io.papermc.paper.generated | 1 | 100% Accounted |
 | io.papermc.paper.inventory.tooltip | 8 | 100% Accounted |
 | io.papermc.paper.math | 92 | 100% Accounted |
-| io.papermc.paper.persistence | 32 | 100% Accounted |
+| io.papermc.paper.mods | 14 | 100% Accounted |
+| io.papermc.paper.persistence | 34 | 100% Accounted |
 | io.papermc.paper.plugin | 30 | 100% Accounted |
 | io.papermc.paper.plugin.bootstrap | 14 | 100% Accounted |
 | io.papermc.paper.plugin.configuration | 36 | 100% Accounted |
@@ -83,27 +84,28 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | io.papermc.paper.plugin.lifecycle.event.handler.configuration | 6 | 100% Accounted |
 | io.papermc.paper.plugin.lifecycle.event.registrar | 4 | 100% Accounted |
 | io.papermc.paper.plugin.lifecycle.event.types | 8 | 100% Accounted |
-| io.papermc.paper.plugin.loader | 6 | 100% Accounted |
+| io.papermc.paper.plugin.loader | 8 | 100% Accounted |
 | io.papermc.paper.plugin.loader.library | 4 | 100% Accounted |
 | io.papermc.paper.plugin.provider.classloader | 30 | 100% Accounted |
 | io.papermc.paper.plugin.provider.entrypoint | 4 | 100% Accounted |
 | io.papermc.paper.raytracing | 20 | 100% Accounted |
-| io.papermc.paper.registry | 12 | 100% Accounted |
-| io.papermc.paper.registry.data | 142 | 100% Accounted |
+| io.papermc.paper.registry | 18 | 100% Accounted |
+| io.papermc.paper.registry.data | 172 | 100% Accounted |
 | io.papermc.paper.registry.data.client | 4 | 100% Accounted |
 | io.papermc.paper.registry.data.dialog | 68 | 100% Accounted |
 | io.papermc.paper.registry.data.dialog.action | 2 | 100% Accounted |
 | io.papermc.paper.registry.data.dialog.body | 16 | 100% Accounted |
 | io.papermc.paper.registry.data.dialog.input | 42 | 100% Accounted |
 | io.papermc.paper.registry.data.dialog.type | 26 | 100% Accounted |
-| io.papermc.paper.registry.event | 22 | 100% Accounted |
+| io.papermc.paper.registry.event | 34 | 100% Accounted |
 | io.papermc.paper.registry.event.type | 12 | 100% Accounted |
-| io.papermc.paper.registry.set | 14 | 100% Accounted |
+| io.papermc.paper.registry.set | 28 | 100% Accounted |
 | io.papermc.paper.registry.tag | 2 | 100% Accounted |
 | io.papermc.paper.scoreboard.numbers | 4 | 100% Accounted |
 | io.papermc.paper.tag | 68 | 100% Accounted |
 | io.papermc.paper.text | 4 | 100% Accounted |
 | io.papermc.paper.threadedregions.scheduler | 52 | 100% Accounted |
+| io.papermc.paper.world | 4 | 100% Accounted |
 | io.papermc.paper.world.damagesource | 32 | 100% Accounted |
 | io.papermc.paper.world.flag | 6 | 100% Accounted |
 | net.md_5.bungee.api | 102 | 100% Accounted |
@@ -131,14 +133,14 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | net.md_5.bungee.protocol | 76 | 100% Accounted |
 | net.md_5.bungee.protocol.channel | 3 | 100% Accounted |
 | net.md_5.bungee.tab | 7 | 100% Accounted |
-| org.bukkit | 1762 | 100% Accounted |
+| org.bukkit | 1786 | 100% Accounted |
 | org.bukkit.advancement | 52 | 100% Accounted |
 | org.bukkit.attribute | 34 | 100% Accounted |
 | org.bukkit.ban | 16 | 100% Accounted |
-| org.bukkit.block | 812 | 100% Accounted |
+| org.bukkit.block | 814 | 100% Accounted |
 | org.bukkit.block.banner | 6 | 100% Accounted |
 | org.bukkit.block.data | 164 | 100% Accounted |
-| org.bukkit.block.data.type | 372 | 100% Accounted |
+| org.bukkit.block.data.type | 376 | 100% Accounted |
 | org.bukkit.block.sign | 16 | 100% Accounted |
 | org.bukkit.boss | 70 | 100% Accounted |
 | org.bukkit.command | 166 | 100% Accounted |
@@ -149,7 +151,7 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | org.bukkit.conversations | 40 | 100% Accounted |
 | org.bukkit.damage | 30 | 100% Accounted |
 | org.bukkit.enchantments | 52 | 100% Accounted |
-| org.bukkit.entity | 3466 | 100% Accounted |
+| org.bukkit.entity | 3484 | 100% Accounted |
 | org.bukkit.entity.boat | 0 | 100% Accounted |
 | org.bukkit.entity.minecart | 42 | 100% Accounted |
 | org.bukkit.event | 16 | 100% Accounted |
@@ -171,10 +173,10 @@ Generated on: 2026-10-20T18:59:49.169890365Z
 | org.bukkit.inventory.meta.components | 116 | 100% Accounted |
 | org.bukkit.inventory.meta.tags | 22 | 100% Accounted |
 | org.bukkit.inventory.meta.trim | 16 | 100% Accounted |
-| org.bukkit.inventory.view | 120 | 100% Accounted |
-| org.bukkit.inventory.view.builder | 30 | 100% Accounted |
-| org.bukkit.loot | 18 | 100% Accounted |
-| org.bukkit.map | 66 | 100% Accounted |
+| org.bukkit.inventory.view | 126 | 100% Accounted |
+| org.bukkit.inventory.view.builder | 40 | 100% Accounted |
+| org.bukkit.loot | 30 | 100% Accounted |
+| org.bukkit.map | 68 | 100% Accounted |
 | org.bukkit.material | 42 | 100% Accounted |
 | org.bukkit.metadata | 70 | 100% Accounted |
 | org.bukkit.packs | 28 | 100% Accounted |

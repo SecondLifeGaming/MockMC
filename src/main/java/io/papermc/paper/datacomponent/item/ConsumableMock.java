@@ -3,19 +3,19 @@ package io.papermc.paper.datacomponent.item;
 import com.google.common.base.Preconditions;
 import io.papermc.paper.datacomponent.item.consumable.ConsumeEffect;
 import io.papermc.paper.datacomponent.item.consumable.ItemUseAnimation;
-import io.papermc.paper.registry.keys.SoundEventKeys;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
-import net.kyori.adventure.key.Key;
+import org.bukkit.Sound;
 import org.checkerframework.checker.index.qual.NonNegative;
 import org.jetbrains.annotations.Unmodifiable;
 import org.jspecify.annotations.NullMarked;
+import org.jspecify.annotations.Nullable;
 
 import java.util.List;
 
 @NullMarked
 @SuppressWarnings(
 {"NonExtendableApiUsage", "UnstableApiUsage"})
-public record ConsumableMock(@NonNegative float consumeSeconds, ItemUseAnimation animation, Key sound,
+public record ConsumableMock(@NonNegative float consumeSeconds, ItemUseAnimation animation, @Nullable Sound sound,
 		boolean hasConsumeParticles, @Unmodifiable List<ConsumeEffect> consumeEffects) implements Consumable
 {
 
@@ -31,7 +31,7 @@ public record ConsumableMock(@NonNegative float consumeSeconds, ItemUseAnimation
 
 		private float consumeSeconds = 1.6F;
 		private ItemUseAnimation consumeAnimation = ItemUseAnimation.EAT;
-		private Key eatSound = SoundEventKeys.ENTITY_GENERIC_EAT;
+		private @Nullable Sound eatSound = Sound.ENTITY_GENERIC_EAT;
 		private boolean hasConsumeParticles = true;
 		private final List<ConsumeEffect> effects = new ObjectArrayList<>();
 
@@ -52,7 +52,7 @@ public record ConsumableMock(@NonNegative float consumeSeconds, ItemUseAnimation
 		}
 
 		@Override
-		public Builder sound(Key sound)
+		public Builder sound(@Nullable Sound sound)
 		{
 			this.eatSound = sound;
 			return this;

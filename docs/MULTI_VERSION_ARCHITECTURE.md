@@ -24,16 +24,16 @@ MockMC pins the target platform builds in `jars/manifests/versions.json`:
 
 | Platform      | Pinned Artifact                  | Release Line     | Scope / Authority                                                                          |
 | ------------- | -------------------------------- | ---------------- | ------------------------------------------------------------------------------------------ |
-| **Paper**     | `paper-26.3-206.jar`             | 26.3 (Primary)   | **Canonical source of truth** for Bukkit and Paper (`org.bukkit.*`, `io.papermc.paper.*`). |
+| **Paper**     | `paper-26.4.1-81.jar`            | 26.4.1 (Primary) | **Canonical source of truth** for Bukkit and Paper (`org.bukkit.*`, `io.papermc.paper.*`). |
 | **Folia**     | `folia-26.3-3.jar`               | 26.3 (Extension) | **Platform-exclusive scope only**: `io.papermc.paper.threadedregions.*`.                   |
-| **Velocity**  | `velocity-4.3.0-44.jar`          | 4.3.0            | Proxy API: `com.velocitypowered.api.*`.                                                    |
+| **Velocity**  | `velocity-4.4.2-SNAPSHOT-2.jar`  | 4.4.2-SNAPSHOT   | Proxy API: `com.velocitypowered.api.*`.                                                    |
 | **Waterfall** | `waterfall-1.21-615.jar`         | 1.21             | Proxy API: `net.md_5.bungee.*`.                                                            |
 
-### Platform Tiering & Historical Multi-Version Range (1.20.6 – 26.3)
+### Platform Tiering & Historical Multi-Version Range (1.20.6 – 26.4.1)
 
-MockMC tracks the full modern component era spanning **1.20.6 through 26.3**.
+MockMC tracks the full modern component era spanning **1.20.6 through 26.4.1**.
 
-- **Canonical Authority**: Paper 26.3 defines the primary compile surface.
+- **Canonical Authority**: Paper 26.4.1 defines the primary compile surface.
 - **Architectural Isolation**: Platform extensions like Folia supply regional threading namespaces (`io.papermc.paper.threadedregions.*`), while Velocity and Waterfall provide proxy APIs in their own respective packages.
 - **Zero Downgrade Invariant**: MetaMiner enforces that platform extension passes and historical scans can never modify or downgrade classes emitted by canonical Paper.
 - **Pairwise & Range Diffs**: Bytecode manifests across all pinned versions in `versions.json` feed the diff engine to identify binary and source breaks.
@@ -46,7 +46,7 @@ The generator scans and processes bytecode in three strictly ordered passes:
 
 ```
 +-----------------------------------------------------------------------+
-|  Pass 1: Canonical Paper Pass (paper-26.3-206)                         |
+|  Pass 1: Canonical Paper Pass (paper-26.4.1-81)                         |
 |  - Generates org.bukkit.* and io.papermc.paper.*                      |
 |  - Canonical authority for all shared server classes                   |
 +-----------------------------------------------------------------------+

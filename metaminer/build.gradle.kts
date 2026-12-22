@@ -85,9 +85,17 @@ tasks {
 	}
 
 	runServer {
-		minecraftVersion("26.3")
+		@Suppress("UNCHECKED_CAST")
+		val manifestRoot = groovy.json.JsonSlurper().parse(rootProject.file("jars/manifests/versions.json")) as Map<String, Any?>
+		@Suppress("UNCHECKED_CAST")
+		val paperVersions = ((manifestRoot["platforms"] as Map<String, Map<String, Any?>>)["paper"]!!["versions"]) as List<Map<String, Any?>>
+		val primaryPaper = paperVersions.firstOrNull { it["primary"] == true } ?: paperVersions.first()
+		val primaryPaperVersion = primaryPaper["version"] as String
+		val primaryPaperJar = (primaryPaper["url"] as String).substringAfterLast('/')
+
+		minecraftVersion(primaryPaperVersion)
 		pluginJars.setFrom(shadowJar.flatMap { it.archiveFile })
-		runClasspath.setFrom(rootProject.file("jars/paper-26.3-157.jar"))
+		runClasspath.setFrom(rootProject.file("jars/$primaryPaperJar"))
 		jvmArgs("-Xshare:off", "-XX:-TieredCompilation")
 	}
 
